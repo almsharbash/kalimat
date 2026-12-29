@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keep,includedescriptorclasses class com.kalimat.app.**$$serializer { *; }
+-keepclassmembers class com.kalimat.app.** { *** Companion; }
+-keepclasseswithmembers class com.kalimat.app.** { kotlinx.serialization.KSerializer serializer(...); }

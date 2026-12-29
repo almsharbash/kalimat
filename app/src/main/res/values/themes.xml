@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- manifest يطلب الوضع الليلي تلقائياً من النظام؛ الألوان الفعلية تُدار من Compose -->
+    <style name="Theme.Kalimat" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/k_top2</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

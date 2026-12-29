@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://drive.google.com/file/d/18Chhd9ZFAs4PMv8aZcbC8m7qaVY1eJmR/view?usp=drivesdk" alt="شعار كلمات" width="140" />
+  <img src="https://raw.githubusercontent.com/almsharbash/kalimat/main/logo.png" alt="شعار كلمات" width="140" />
   <h1>كلمات | Kalimat</h1>
   <p><strong>منصة تواصل اجتماعي عربية خفيفة وسريعة</strong></p>
 </div>
@@ -16,10 +16,10 @@
 - تجربة استخدام بسيطة تركّز على المحتوى والتواصل الحقيقي.
 
 ## الحساب الرسمي
-لأي استفسارات أو اقتراحات لتطوير المنصة، يمكنكم التواصل معنا عبر الحساب الرسمي: **فريق كلمات**.
+لأي استفسارات أو اقتراحات لتطوير المنصة، يمكنكم التواصل معنا عبر الحساب الرسمي: **فريق كلمات**. kalimat2026go@gmail.com
 
 ---
 
 <p align="center">
-  صُمّمت بحب للمستخدم العربي ✨
+تطوير ياسر الحسين ✨
 </p>

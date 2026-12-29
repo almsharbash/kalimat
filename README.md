@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.png" alt="شعار كلمات" width="140" />
+  <img src="https://drive.google.com/file/d/18Chhd9ZFAs4PMv8aZcbC8m7qaVY1eJmR/view?usp=drivesdk" alt="شعار كلمات" width="140" />
   <h1>كلمات | Kalimat</h1>
   <p><strong>منصة تواصل اجتماعي عربية خفيفة وسريعة</strong></p>
 </div>
